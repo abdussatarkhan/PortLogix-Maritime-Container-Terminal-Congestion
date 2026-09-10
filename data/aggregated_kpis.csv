@@ -1,0 +1,6 @@
+entity_type,total_records,mean_dwell_hours,p95_crane_moves_per_hour,anomaly_count
+Ultra Large Container Vessel,234,54.04,103.36,23
+Post-Panamax Carrier,248,53.51,109.69,19
+Feeder Vessel,231,52.13,102.59,30
+Reefer Express,242,49.86,101.98,23
+Bulk Carrier,245,51.4,103.2,21
